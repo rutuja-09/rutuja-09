@@ -20,10 +20,10 @@ That is the rule we give [Enterprise GPT](https://github.com/rutuja-09/enterpris
 
 | | Project | What I did |
 |:---:|:---:|---|
-| <img src="icons/job-search.svg" width="48" alt=""> | [**AI Job Board**](https://github.com/rutuja-09/AI-Job-Board) | A job search app that ranks jobs against your resume, then gives your resume and the best matches to a Gemini assistant that answers your questions about them<br>`Python` `Streamlit` `Gemini` `SQLite` `scikit-learn` |
 | <img src="icons/documents.svg" width="48" alt=""> | [**Enterprise GPT**](https://github.com/rutuja-09/enterprise-gpt-rag-assistant) | Team project: an assistant that answers questions from company documents and cites its sources. I connected document uploads to the indexing queue, marked failed uploads, and adjusted which documents reach the model<br>`Python` `FastAPI` `RAG` `Gemini` |
-| <img src="icons/dashboard.svg" width="48" alt=""> | [**FedEx Logistics Dashboard**](https://github.com/rutuja-09/fedex-logistics-powerbi-dashboard) | A Power BI dashboard on about 10,000 shipments. 88.5% arrived on time, and it breaks down delivery times by country and vendor. The [Python analysis](https://github.com/rutuja-09/fedex-logistics-eda) is in its own repository<br>`Power BI` `DAX` `Power Query` `Python` |
+| <img src="icons/job-search.svg" width="48" alt=""> | [**AI Job Board**](https://github.com/rutuja-09/AI-Job-Board) | A job search app that ranks jobs against your resume, then gives your resume and the best matches to a Gemini assistant that answers your questions about them<br>`Python` `Streamlit` `Gemini` `SQLite` `scikit-learn` |
 | <img src="icons/machine.svg" width="48" alt=""> | [**Machine Failure Prediction**](https://github.com/rutuja-09/tata-steel-machine-failure-prediction) | Compared and tuned three models, and used statistical tests to check which readings relate to failures<br>`Python` `pandas` `scikit-learn` |
+| <img src="icons/dashboard.svg" width="48" alt=""> | [**FedEx Logistics Dashboard**](https://github.com/rutuja-09/fedex-logistics-powerbi-dashboard) | A Power BI dashboard on about 10,000 shipments. 88.5% arrived on time, and it breaks down delivery times by country and vendor. The [Python analysis](https://github.com/rutuja-09/fedex-logistics-eda) is in its own repository<br>`Power BI` `DAX` `Power Query` `Python` |
 
 ## Tech stack
 
